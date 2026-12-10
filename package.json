@@ -29,11 +29,11 @@
   "devDependencies": {
     "@types/node": "^26.6.11",
     "nuxtseo-layer-devtools": "^6.0.2",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.3.13"
+    "vue-tsc": "^3.4.0"
   },
   "packageManager": "pnpm@12.16.1"
 }
