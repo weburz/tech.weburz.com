@@ -45,7 +45,7 @@ jobs:
           key: vale-microsoft-${{ hashFiles('.vale.ini') }}
 
       - name: Run spell checker
-        uses: vale-cli/vale-action@v3.0.0
+        uses: vale-cli/vale-action@v3.0.1
         with:
           reporter: github-pr-review
           sync: ${{ steps.styles.outputs.cache-hit != 'true' }}
