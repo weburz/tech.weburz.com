@@ -17,11 +17,11 @@
   "dependencies": {
     "@iconify-json/lucide": "^1.2.169",
     "@iconify-json/simple-icons": "^1.2.107",
-    "@nuxt/content": "^3.17.0",
+    "@nuxt/content": "^3.17.1",
     "@nuxt/image": "^2.2.0",
     "@nuxt/ui": "^4.13.3",
     "@nuxtjs/seo": "^6.2.1",
-    "@takumi-rs/core": "^2.23.2",
+    "@takumi-rs/core": "^2.24.1",
     "@vueuse/core": "^15.1.0",
     "nuxt": "^4.7.1",
     "tailwindcss": "^4.3.5"
